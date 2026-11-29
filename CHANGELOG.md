@@ -1,5 +1,11 @@
 # Changelog
 
+## 13.0.0, 2026-11-29
+
+* Update Facebook service to latest Facebook Graph API version v27.0 (richard67)
+* Add PHP 8.6 support, drop PHP 8.2 support (richard67)
+* Update dependencies (richard67)
+
 ## 12.1.0, 2026-08-16
 
 * Update Facebook service to latest Facebook Graph API version v26.0 (richard67)
