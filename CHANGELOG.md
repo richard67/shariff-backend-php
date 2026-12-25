@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.0.1, 2026-12-25
+
+* Update dependencies (richard67)
+
 ## 13.0.0, 2026-11-29
 
 * Update Facebook service to latest Facebook Graph API version v27.0 (richard67)
