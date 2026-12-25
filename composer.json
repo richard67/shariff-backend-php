@@ -18,15 +18,15 @@
         "php": "^8.3 <8.7",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "guzzlehttp/guzzle": "^7.17.0",
-        "laminas/laminas-cache": "^4.4",
+        "guzzlehttp/guzzle": "^7.19.1",
+        "laminas/laminas-cache": "^4.4.1",
         "laminas/laminas-cache-storage-adapter-filesystem": "^3.2",
         "laminas/laminas-cache-storage-adapter-memory": "^3.2",
         "psr/log": "^1 | ^2 | ^3.0.2"
     },
     "require-dev": {
-        "captainhook/captainhook": "^5.29",
-        "friendsofphp/php-cs-fixer": "^3.95",
+        "captainhook/captainhook": "^5.29.4",
+        "friendsofphp/php-cs-fixer": "^3.95.33",
         "phpmd/phpmd": "^2.15",
         "phpstan/phpstan": "^1.12",
         "phpunit/phpunit": "^9.6.39"
